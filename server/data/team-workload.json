@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Frontend",
+    "value": 35
+  },
+  {
+    "label": "Backend",
+    "value": 28
+  },
+  {
+    "label": "DevOps",
+    "value": 15
+  },
+  {
+    "label": "Testing",
+    "value": 12
+  },
+  {
+    "label": "Documentation",
+    "value": 10
+  }
+]

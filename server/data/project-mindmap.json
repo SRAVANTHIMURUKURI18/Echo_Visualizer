@@ -1,0 +1,33 @@
+{
+  "Project": {
+    "Frontend": {
+      "React": {
+        "Components": {},
+        "Hooks": {},
+        "Utils": {}
+      },
+      "Styling": {
+        "CSS Modules": {},
+        "Themes": {}
+      }
+    },
+    "Backend": {
+      "Flask": {
+        "Routes": {},
+        "Models": {},
+        "Services": {}
+      },
+      "Database": {
+        "PostgreSQL": {},
+        "Migrations": {}
+      }
+    },
+    "DevOps": {
+      "Docker": {},
+      "CI/CD": {
+        "GitHub Actions": {},
+        "Testing": {}
+      }
+    }
+  }
+}

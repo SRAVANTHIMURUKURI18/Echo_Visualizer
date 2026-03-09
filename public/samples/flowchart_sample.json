@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    { "id": "1", "label": "Start", "type": "start" },
+    { "id": "2", "label": "Receive JSON File" },
+    { "id": "3", "label": "Parse JSON" },
+    { "id": "4", "label": "Valid JSON?", "type": "decision" },
+    { "id": "5", "label": "Detect Visualization Type" },
+    { "id": "6", "label": "Show Error", "type": "end" },
+    { "id": "7", "label": "Render Mind Map" },
+    { "id": "8", "label": "Render Flowchart" },
+    { "id": "9", "label": "Render Pie Chart" },
+    { "id": "10", "label": "Display", "type": "end" }
+  ],
+  "edges": [
+    { "source": "1", "target": "2", "label": "Upload" },
+    { "source": "2", "target": "3" },
+    { "source": "3", "target": "4" },
+    { "source": "4", "target": "5", "label": "Yes" },
+    { "source": "4", "target": "6", "label": "No" },
+    { "source": "5", "target": "7", "label": "Nested" },
+    { "source": "5", "target": "8", "label": "Nodes+Edges" },
+    { "source": "5", "target": "9", "label": "Array" },
+    { "source": "7", "target": "10" },
+    { "source": "8", "target": "10" },
+    { "source": "9", "target": "10" }
+  ]
+}
